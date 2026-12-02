@@ -45,10 +45,7 @@ Liu wrote a probability simulator for each of the three main ways to cast a hexa
 
 ## Project Outcomes
 
-- "Changes" v1.0 AI Robot art installation × 1
-- Accordion-folded brochure (installation manual and project introduction) × 1
-- Illustrations × 2, posters × 6, commemorative / wishing coins × 2
-- Questionnaire and data visualisation × 1
+- "Changes" v1.0 AI Robot art installation
 
 ## Video Demo and More
 
